@@ -1,5 +1,6 @@
 import "./globals.css";
 import Link from "next/link";
+import Image from "next/image";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -12,7 +13,16 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en">
       <body>
         <header className="header">
-          <Link className="brand" href="/">Flex Compute</Link>
+          <Link className="brand" href="/" aria-label="Flex Compute home">
+            <Image
+              src="/flexcompute-logo.png"
+              alt="Flex Compute"
+              width={248}
+              height={165}
+              className="brandLogo"
+              priority
+            />
+          </Link>
           <nav>
             <a href="/#waitlist">Join Waitlist</a>
           </nav>

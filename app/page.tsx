@@ -1,3 +1,4 @@
+import Image from "next/image";
 import WaitlistForm from "@/components/waitlist-form";
 
 const proofPoints = [
@@ -33,6 +34,16 @@ export default function HomePage() {
     <>
       <section className="hero waitlistHero">
         <div className="waitlistIntro">
+          <div className="heroLogoFrame">
+            <Image
+              src="/flexcompute-logo.png"
+              alt="Flex Compute logo"
+              width={640}
+              height={427}
+              className="heroLogo"
+              priority
+            />
+          </div>
           <span className="eyebrow">Flex Compute</span>
           <h1>Queue AI jobs now. Run them later when GPUs and electricity get cheaper.</h1>
           <p>
